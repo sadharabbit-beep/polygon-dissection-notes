@@ -1,0 +1,163 @@
+necessary
+PASS 6 points, 19 candidates, at most 5 possible partners
+PASS 8 points, 25 candidates, at most 7 possible partners
+PASS 22 points, 65 candidates, at most 21 possible partners
+PASS 26 points, 77 candidates, at most 25 possible partners
+PASS continuous cover of [1, phi), including a=3/2
+
+paths
+PASS  field, translation lattice generator, B rectangle
+PASS  four contraction cases
+PASS  central words, prefix bounds, bounded routing
+
+eight
+PASS: two triangle subdivisions, all five residue cases and the infinite tail.
+
+examples/verify
+Checking n3.json
+PASS | 3310 convex cells per copy, common denominator 24
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 12]
+Checking n4.json
+PASS | 5909 convex cells per copy, common denominator 32
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 16]
+Checking n5.json
+PASS | 12232 convex cells per copy, common denominator 40
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 20]
+Checking n6.json
+PASS | 22627 convex cells per copy, common denominator 48
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 24]
+Checking n7.json
+PASS | 38269 convex cells per copy, common denominator 56
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 28]
+
+bypass
+2 + phi < 2a < 25: two empty leaf rounds
+stage=2 cells=2096 far=4 maxvertices=129 deleted=0
+sizes 
+bypass 
+stage=3 cells=43697 far=6 maxvertices=597 deleted=0
+sizes 
+bypass 
+2 phi < 2a < 25: all bypass checks
+stage=1 cells=1764 far=8 maxvertices=291 deleted=1736
+sizes 2:1736 
+bypass 3:1736 
+stage=2 cells=3042 far=15 maxvertices=1171 deleted=380
+sizes 2:380 
+bypass 8:250 9:130 
+stage=3 cells=47552 far=12 maxvertices=640 deleted=192
+sizes 2:192 
+bypass 0:32 3:160 
+stage=4 cells=363460 far=40 maxvertices=6428 deleted=1815
+sizes 15:1005 20:810 
+bypass 7:1815 
+PASS: L2,L3 empty on upper range; all deletion components admit bounded bypasses.
+
+outer
+stage=1 cells=63 far=8 maxvertices=291 deleted=36
+sizes 2:36 
+bypass 3:36 
+stage=2 cells=443 far=4 maxvertices=129 deleted=0
+sizes 
+bypass 
+stage=3 cells=2320 far=6 maxvertices=597 deleted=0
+sizes 
+bypass 
+stage=4 cells=7973 far=12 maxvertices=1835 deleted=0
+sizes 
+bypass 
+PASS: every deleted component has nonempty connected surviving boundary via bounded paths.
+
+buildA
+cells 212718 far 47 maxvert 5788 remained 208158
+0 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:4187 3:23944 4:184585 
+1 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:4210 3:65383 4:143117 
+2 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:13 2:4213 3:68889 4:139587 
+3 maxpath=4 maxcluster=0 cycled=0 loops=0: 2:4207 3:71966 4:136491 
+4 maxpath=2 maxcluster=20 cycled=20 loops=0: 2:115 3:4372 4:26441 5:40438 6:53973 7:51763 8:22361 9:7433 10:1148 12:150 14:216 
+5 maxpath=2 maxcluster=3 cycled=0 loops=0: 2:137 3:4520 4:27516 5:40014 6:51141 7:53595 8:22233 9:7433 10:576 12:330 14:800 
+6 maxpath=0 maxcluster=2 cycled=0 loops=0: 3:4520 4:26654 5:38652 6:51141 7:55255 8:21987 9:7001 10:576 11:610 12:330 14:800 15:632 
+time 223.42 outputs 407 splits 1897 1826 cells 2131
+time 229.08 visited 2131/2131 clock 112769 sigs 81139
+
+buildB
+cells 33552 far 34 maxvert 3687 remained 33444
+0 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:86 3:3814 4:29650 
+1 maxpath=4 maxcluster=0 cycled=0 loops=0: 2:90 3:9336 4:24122 
+2 maxpath=2 maxcluster=15 cycled=15 loops=0: 2:7 3:1141 4:5237 5:4424 6:13086 7:4608 8:2802 9:1224 10:128 12:120 13:198 14:480 
+3 maxpath=2 maxcluster=2 cycled=0 loops=0: 2:4 3:1158 4:5216 5:4424 6:12946 7:4740 8:2762 9:1224 10:128 13:198 14:648 
+4 maxpath=0 maxcluster=2 cycled=0 loops=0: 3:1158 4:5216 5:4424 6:12946 7:4740 8:2738 9:1176 10:128 13:198 14:648 15:72 
+time 26.88 outputs 174 splits 660 637 cells 702
+time 29.20 visited 702/702 clock 32001 sigs 22467
+
+buildC
+cells 2774 far 16 maxvert 481 remained 2680
+0 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:86 3:346 4:2340 
+1 maxpath=4 maxcluster=0 cycled=0 loops=0: 2:90 3:714 4:1966 
+2 maxpath=0 maxcluster=12 cycled=0 loops=0: 3:117 4:451 5:234 6:1119 7:420 8:129 9:56 10:64 11:6 13:36 14:48 
+time 0.22 outputs 133 splits 379 372 cells 421
+time 1.71 visited 421/421 clock 21850 sigs 15813
+
+buildD
+cells 25039 far 16 maxvert 564 remained 24906
+0 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:117 3:3284 4:21636 
+1 maxpath=4 maxcluster=0 cycled=0 loops=0: 2:129 3:5414 4:19492 
+2 maxpath=0 maxcluster=12 cycled=0 loops=0: 3:538 4:7004 5:530 6:8177 7:4236 8:1038 9:226 10:1854 11:1139 12:80 13:72 14:12 
+time 1.76 outputs 249 splits 796 788 cells 961
+time 28.48 visited 961/961 clock 323741 sigs 254852
+
+buildE
+cells 6203 far 13 maxvert 494 remained 6139
+0 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:58 3:880 4:5263 
+1 maxpath=4 maxcluster=0 cycled=0 loops=0: 2:60 3:1164 4:4975 
+2 maxpath=0 maxcluster=5 cycled=0 loops=0: 3:92 4:2842 5:140 6:2391 7:348 8:326 
+time 0.43 outputs 53 splits 93 85 cells 94
+time 12.42 visited 94/94 clock 154967 sigs 140429
+
+buildF
+cells 6967 far 12 maxvert 448 remained 6906
+0 maxpath=0 maxcluster=0 cycled=0 loops=0: 1:2 2:57 3:1304 4:5604 
+1 maxpath=4 maxcluster=0 cycled=0 loops=0: 2:57 3:1528 4:5378 
+2 maxpath=0 maxcluster=5 cycled=0 loops=0: 3:124 4:3123 5:100 6:3003 7:188 8:368 
+time 0.57 outputs 49 splits 83 77 cells 81
+time 39.34 visited 81/81 clock 529052 sigs 453432
+
+certA
+c1 355 c2 1979 E 7273 V 4925
+minweight 1284069867964 error 3
+time 3.27 graphs 81139 failed 0 tests 8650149 flows 510783 miss 0 worst 100020 cuts 0
+
+certB
+c1 187 c2 831 E 2821 V 1846
+minweight 1010000000000 error 2
+time 2.73 graphs 22467 failed 0 tests 2852774 flows 130895 miss 0 worst 100020 cuts 0
+
+certC
+c1 158 c2 671 E 2234 V 1471
+minweight 1010000000000 error 2
+time 1.77 graphs 15813 failed 0 tests 1674588 flows 103977 miss 0 worst 100020 cuts 0
+
+certD
+c1 307 c2 4685 E 19673 V 17743
+minweight 1557014018976 error 6
+time 14.65 graphs 254852 failed 0 tests 26282661 flows 1473925 miss 0 worst 100020 cuts 0
+
+certE
+c1 65 c2 805 E 3835 V 5950
+minweight 500000000000 error 2
+time 13.52 graphs 140429 failed 0 tests 10011262 flows 733645 miss 0 worst 100020 cuts 0
+
+certF
+c1 59 c2 835 E 4052 V 7449
+minweight 2010000000000 error 2
+time 49.48 graphs 453432 failed 0 tests 28173206 flows 2254596 miss 0 worst 100020 cuts 0

@@ -1,0 +1,51 @@
+# Selected output only. See VERIFY.md for commands and scope.
+shared must.py
+shared certify.py 18
+shared verify.py
+Group A
+time 3.76 graphs 81139 failed 0 tests 8650149 flows 509849 miss 0 worst 1000140 cuts 0
+Group B
+time 1.10 graphs 22467 failed 0 tests 2362730 flows 134781 miss 0 worst 1000140 cuts 0
+Group C
+time 0.82 graphs 15813 failed 0 tests 1674588 flows 95147 miss 0 worst 1000140 cuts 0
+Group D
+time 15.42 graphs 254852 failed 0 tests 26282661 flows 1496941 miss 0 worst 1000140 cuts 0
+Group E
+time 7.37 graphs 140429 failed 0 tests 10011262 flows 740000 miss 0 worst 1000140 cuts 0
+Group F
+time 20.81 graphs 453432 failed 0 tests 28173206 flows 2419818 miss 0 worst 1000140 cuts 0
+full verification passed, graphs 968132 tests 77154596
+mod7 must.py
+mod7 modulus_lower.py
+mod7 verify.py
+Group A
+time 3.35 graphs 81139 failed 0 tests 8650149 flows 502875 miss 0 worst 1000140 cuts 0
+Group B
+time 1.00 graphs 22467 failed 0 tests 2362730 flows 135825 miss 0 worst 1000140 cuts 0
+Group C
+time 0.73 graphs 15813 failed 0 tests 1674588 flows 94589 miss 0 worst 1000140 cuts 0
+Group D
+time 15.25 graphs 254852 failed 0 tests 26282661 flows 1451871 miss 0 worst 1000140 cuts 0
+Group E
+time 8.01 graphs 140429 failed 0 tests 10011262 flows 714320 miss 0 worst 1000140 cuts 0
+Group F
+time 20.62 graphs 453432 failed 0 tests 28173206 flows 2333604 miss 0 worst 1000140 cuts 0
+full verification passed, graphs 968132 tests 77154596
+mod7 old.py --cert old.cert
+DF obstruction.py
+DF separate.py
+Group A
+time 2.87 graphs 81139 failed 0 tests 8650149 flows 500167 miss 0 worst 1000140 cuts 0
+Group B
+time 0.85 graphs 22467 failed 0 tests 2362730 flows 135825 miss 0 worst 1000140 cuts 0
+Group C
+time 0.61 graphs 15813 failed 0 tests 1674588 flows 94109 miss 0 worst 1000140 cuts 0
+Group D
+time 15.49 graphs 254852 failed 0 tests 26282661 flows 1448519 miss 0 worst 1000140 cuts 0
+Group E
+time 7.20 graphs 140429 failed 0 tests 10011262 flows 714178 miss 0 worst 1000140 cuts 0
+Group F
+time 20.52 graphs 453432 failed 0 tests 28173206 flows 2254310 miss 0 worst 1000140 cuts 0
+full verification passed, graphs 968132 tests 77154596
+DF verify.py
+PASS: weights and cuts on reused balls

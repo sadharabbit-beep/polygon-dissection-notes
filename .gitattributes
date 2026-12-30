@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.gz binary
+*.xz binary
+*.cells binary
+*.typ -diff
+*.rows -diff
+*.cert -diff
+*.w -diff
+examples/*.json -diff
+classification/examples/*.json -diff

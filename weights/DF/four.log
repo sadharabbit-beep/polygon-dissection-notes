@@ -1,0 +1,11 @@
+D scales [(-8, 8), (-176, 112)] stars 3179
+exact projection [((4,), 1)]
+F scales [(20, -8), (12, 0)] stars 1841
+exact projection [((-4, 2), -1)]
+D forces 4w=1. F forces 4w-2x=1. A common mod 5 rule forces x=0.
+[(0, 4), (12, 0), (-20, 16)] 3216 (360,624) cannot stay tied. Every divisor of 72 fails.
+F only: every divisor of 72 fails, including 1,2,3,4,6.
+After merging (866, 866, 866, 866) from ('F', [((360, 404), 1), ((360, 404), 1), ((360, 704), 3), ((360, 704), 3)])
+After merging (866, 866, 866, 13276, 13402, 13668) from ('F', [((420, 604), 0), ((376, 604), 1), ((340, 604), 3), ((340, 604), 3), ((360, 604), 4), ((420, 604), 1)])
+After merging (866, 866, 13276, 13276, 13402, 13402) from ('F', [((420, 604), 0), ((328, 604), 2), ((340, 604), 3), ((340, 604), 3), ((360, 604), 4), ((433, 604), 0)])
+Twice row 2 minus rows 1 and 3 forces 2x=0, with x=w(420,604;1).

@@ -1,0 +1,91 @@
+m=72 impossible by 4a=1 and 4a+positive=1, hence every divisor impossible.
+m=5 impossible by 58 merged equations yielding 2x+2y+4z=0.
+4 times label 21020 represented by ((636, 656), 5476)
+2 times label 19827 represented by ((439, 677), 4930)
+2 times label 20788 represented by ((466, 649), 5015)
+Conclusion: m >= 7.
+rows in 23490 c1 355 c2 1979 E 7273 V 4925
+rows in 7795 c1 187 c2 831 E 2821 V 1846
+rows in 5983 c1 158 c2 671 E 2234 V 1471
+rows in 62358 c1 307 c2 4685 E 19673 V 17743
+rows in 18223 c1 65 c2 805 E 3835 V 5950
+rows in 24014 c1 59 c2 835 E 4052 V 7449
+Every weight is a function of the unordered T pair and J sum modulo 7.
+D2 33084 T 31124 stars 34101 min 21/1000 0.021
+split types 1288 sizes [(2, 1223), (3, 65)] extra 1353 table size 32477
+split labels checked
+Group A
+c1 355 c2 1979 E 7273 V 4925
+minweight 25545 error 9
+processed 20480 0.4 sec
+processed 40960 1.0 sec
+processed 61440 1.7 sec
+time 2.72 graphs 81139 failed 0 tests 8650149 flows 502875 miss 0 worst 1000140 cuts 0
+
+Group B
+c1 187 c2 831 E 2821 V 1846
+minweight 21000 error 10
+processed 20480 0.6 sec
+time 0.78 graphs 22467 failed 0 tests 2362730 flows 135825 miss 0 worst 1000140 cuts 0
+
+Group C
+c1 158 c2 671 E 2234 V 1471
+minweight 21000 error 10
+time 0.57 graphs 15813 failed 0 tests 1674588 flows 94589 miss 0 worst 1000140 cuts 0
+
+Group D
+c1 307 c2 4685 E 19673 V 17743
+minweight 25233 error 10
+processed 20480 0.5 sec
+processed 40960 1.1 sec
+processed 61440 1.7 sec
+processed 81920 2.3 sec
+processed 102400 2.9 sec
+processed 122880 3.9 sec
+processed 143360 5.0 sec
+processed 163840 6.0 sec
+processed 184320 7.1 sec
+processed 204800 8.2 sec
+processed 225280 9.5 sec
+processed 245760 11.6 sec
+time 12.71 graphs 254852 failed 0 tests 26282661 flows 1451871 miss 0 worst 1000140 cuts 0
+
+Group E
+c1 65 c2 805 E 3835 V 5950
+minweight 23258 error 6
+processed 20480 0.5 sec
+processed 40960 1.0 sec
+processed 61440 1.7 sec
+processed 81920 2.5 sec
+processed 102400 3.7 sec
+processed 122880 4.8 sec
+time 6.19 graphs 140429 failed 0 tests 10011262 flows 714320 miss 0 worst 1000140 cuts 0
+
+Group F
+c1 59 c2 835 E 4052 V 7449
+minweight 22980 error 6
+processed 20480 0.5 sec
+processed 40960 0.8 sec
+processed 61440 1.1 sec
+processed 81920 1.5 sec
+processed 102400 1.8 sec
+processed 122880 2.4 sec
+processed 143360 2.9 sec
+processed 163840 3.5 sec
+processed 184320 4.1 sec
+processed 204800 4.8 sec
+processed 225280 5.4 sec
+processed 245760 6.0 sec
+processed 266240 6.7 sec
+processed 286720 7.7 sec
+processed 307200 8.8 sec
+processed 327680 9.9 sec
+processed 348160 11.0 sec
+processed 368640 12.1 sec
+processed 389120 13.2 sec
+processed 409600 14.3 sec
+processed 430080 15.6 sec
+processed 450560 17.6 sec
+time 17.88 graphs 453432 failed 0 tests 28173206 flows 2333604 miss 0 worst 1000140 cuts 0
+
+full verification passed, graphs 968132 tests 77154596

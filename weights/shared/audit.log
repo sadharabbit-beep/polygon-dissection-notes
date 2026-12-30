@@ -1,0 +1,89 @@
+Only (360,624) kept tied, forced weight 1/4 on at least four entries of a six-term equation.
+Example compressed row (8502, 8502, 8502, 8502, 20748, 20748) quarter labels in this row [8502]
+ABCDEF budget 17 number of variables 21194 rows 13695 nontrivial split groups 1520
+leaves 1181 lower bound 1360179537/80000000 17.0022442125 ceiling 18
+rows in 23490 c1 355 c2 1979 E 7273 V 4925
+rows in 7795 c1 187 c2 831 E 2821 V 1846
+rows in 5983 c1 158 c2 671 E 2234 V 1471
+rows in 62358 c1 307 c2 4685 E 19673 V 17743
+rows in 18223 c1 65 c2 805 E 3835 V 5950
+rows in 24014 c1 59 c2 835 E 4052 V 7449
+For this fixed table, the least working modulus for sum J is 43.
+D2 33084 T 31124 stars 34101 min 1396000485863/300000000000000 0.004653334952876667
+split types 59 sizes [(2, 52), (3, 6), (4, 1)] extra 67 table size 31191
+split list [((348, 433), 2), ((348, 449), 2), ((360, 624), 2), ((366, 570), 2), ((368, 401), 2), ((373, 686), 2), ((373, 714), 2), ((373, 721), 2), ((377, 413), 2), ((377, 429), 2), ((377, 449), 2), ((377, 601), 2), ((381, 526), 2), ((381, 750), 2), ((386, 617), 2), ((389, 393), 2), ((393, 682), 2), ((393, 695), 3), ((393, 714), 2), ((393, 747), 2), ((396, 433), 3), ((401, 676), 2), ((402, 847), 3), ((406, 417), 2), ((406, 687), 2), ((406, 700), 2), ((409, 734), 2), ((413, 457), 2), ((413, 472), 2), ((414, 449), 2), ((420, 624), 2), ((421, 734), 2), ((422, 811), 2), ((426, 700), 2), ((429, 895), 2), ((433, 441), 2), ((434, 700), 3), ((437, 895), 2), ((441, 784), 2), ((449, 867), 3), ((453, 477), 3), ((453, 493), 4), ((453, 494), 2), ((453, 530), 2), ((460, 656), 2), ((460, 740), 2), ((472, 721), 2), ((473, 701), 2), ((480, 492), 2), ((480, 512), 2), ((488, 656), 2), ((492, 540), 2), ((497, 621), 2), ((513, 721), 2), ((540, 640), 2), ((560, 880), 2), ((728, 806), 2), ((730, 773), 2), ((741, 786), 2)]
+Group A
+c1 355 c2 1979 E 7273 V 4925
+minweight 6086 error 9
+processed 20480 0.4 sec
+processed 40960 1.1 sec
+processed 61440 1.9 sec
+time 3.02 graphs 81139 failed 0 tests 8650149 flows 509849 miss 0 worst 1000140 cuts 0
+
+Group B
+c1 187 c2 831 E 2821 V 1846
+minweight 10482 error 10
+processed 20480 0.7 sec
+time 0.89 graphs 22467 failed 0 tests 2362730 flows 134781 miss 0 worst 1000140 cuts 0
+
+Group C
+c1 158 c2 671 E 2234 V 1471
+minweight 8575 error 10
+time 0.66 graphs 15813 failed 0 tests 1674588 flows 95147 miss 0 worst 1000140 cuts 0
+
+Group D
+c1 307 c2 4685 E 19673 V 17743
+minweight 5307 error 10
+processed 20480 0.6 sec
+processed 40960 1.3 sec
+processed 61440 2.0 sec
+processed 81920 2.7 sec
+processed 102400 3.4 sec
+processed 122880 4.5 sec
+processed 143360 5.8 sec
+processed 163840 6.9 sec
+processed 184320 8.1 sec
+processed 204800 9.4 sec
+processed 225280 10.9 sec
+processed 245760 13.2 sec
+time 14.55 graphs 254852 failed 0 tests 26282661 flows 1496941 miss 0 worst 1000140 cuts 0
+
+Group E
+c1 65 c2 805 E 3835 V 5950
+minweight 5096 error 6
+processed 20480 0.5 sec
+processed 40960 1.2 sec
+processed 61440 1.9 sec
+processed 81920 2.9 sec
+processed 102400 4.2 sec
+processed 122880 5.5 sec
+time 7.31 graphs 140429 failed 0 tests 10011262 flows 740000 miss 0 worst 1000140 cuts 0
+
+Group F
+c1 59 c2 835 E 4052 V 7449
+minweight 4653 error 5
+processed 20480 0.6 sec
+processed 40960 0.8 sec
+processed 61440 1.2 sec
+processed 81920 1.6 sec
+processed 102400 2.0 sec
+processed 122880 2.5 sec
+processed 143360 3.1 sec
+processed 163840 3.8 sec
+processed 184320 4.5 sec
+processed 204800 5.2 sec
+processed 225280 5.8 sec
+processed 245760 6.5 sec
+processed 266240 7.2 sec
+processed 286720 8.3 sec
+processed 307200 9.6 sec
+processed 327680 10.8 sec
+processed 348160 12.1 sec
+processed 368640 13.3 sec
+processed 389120 14.6 sec
+processed 409600 15.8 sec
+processed 430080 17.4 sec
+processed 450560 19.9 sec
+time 20.26 graphs 453432 failed 0 tests 28173206 flows 2419818 miss 0 worst 1000140 cuts 0
+
+full verification passed, graphs 968132 tests 77154596

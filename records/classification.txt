@@ -1,0 +1,45 @@
+# Selected output only. See VERIFY.md for commands and scope.
+PASS 6 points, 19 candidates, at most 5 possible partners
+PASS 8 points, 25 candidates, at most 7 possible partners
+PASS 22 points, 65 candidates, at most 21 possible partners
+PASS 26 points, 77 candidates, at most 25 possible partners
+PASS continuous cover of [1, phi), including a=3/2
+PASS  field, translation lattice generator, B rectangle
+PASS  four contraction cases
+PASS  central words, prefix bounds, bounded routing
+PASS: two triangle subdivisions, all five residue cases and the infinite tail.
+PASS: L2,L3 empty on upper range; all deletion components admit bounded bypasses.
+PASS: every deleted component has nonempty connected surviving boundary via bounded paths.
+time 2.50 graphs 81139 failed 0 tests 8650149 flows 510783 miss 0 worst 100020 cuts 0
+PASS A
+time 0.72 graphs 22467 failed 0 tests 2852774 flows 130895 miss 0 worst 100020 cuts 0
+PASS B
+time 0.56 graphs 15813 failed 0 tests 1674588 flows 103977 miss 0 worst 100020 cuts 0
+PASS C
+time 9.61 graphs 254852 failed 0 tests 26282661 flows 1473925 miss 0 worst 100020 cuts 0
+PASS D
+time 3.83 graphs 140429 failed 0 tests 10011262 flows 733645 miss 0 worst 100020 cuts 0
+PASS E
+time 20.13 graphs 453432 failed 0 tests 28173206 flows 2254596 miss 0 worst 100020 cuts 0
+PASS F
+PASS | 3310 convex cells per copy, common denominator 24
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 12]
+PASS | 5909 convex cells per copy, common denominator 32
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 16]
+PASS | 12232 convex cells per copy, common denominator 40
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 20]
+PASS | 22627 convex cells per copy, common denominator 48
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 24]
+PASS | 38269 convex cells per copy, common denominator 56
+PASS | one template has exactly one quarter of the pentagon area
+PASS | all directed edge jumps cancel after subtracting the pentagon
+PASS | exact tiling with four congruent copies, pivot [0, 0, 1, 0, 28]
+PASS: all finite checks for the classification

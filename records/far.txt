@@ -1,0 +1,20 @@
+# Selected output from checks/far/reproduce.py --global
+Testing interval for 6
+6.in absent 4/6 | occurrence count 6 6 0 0 0 0
+test 0: 0 0 0 2 4 4 4 4 4 4 4 4
+Testing interval for 7
+7.in absent 6/6 | occurrence count 0 0 0 0 0 0
+test 0: 0 0 0 2 6 6 6 6 6 6 6 6
+Testing interval for 8
+8.in absent 6/6 | occurrence count 0 0 0 0 0 0
+test 0: 0 0 0 4 6 6 6 6 6 6 6 6
+Testing interval for 38
+38.in absent 4/4 | occurrence count 0 0 0 0
+test 0: 0 0 0 3 4 4 4 4 4 4 4 4
+Testing interval for 46
+46.in absent 1/4 | occurrence count 12 4 6 0
+test 0: 0 0 0 1 1 1 1 1 1 1 1 1
+Testing interval for 48
+48.in absent 1/4 | occurrence count 2 2 4 0
+test 0: 0 0 0 1 1 1 1 1 1 1 1 1
+Checks passed.

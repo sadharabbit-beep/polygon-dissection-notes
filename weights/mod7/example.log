@@ -1,0 +1,12 @@
+b (0, 4) T (750, 828) J (3326, 4272) sum 7598 line,branch sums,bounds (395, ((17, 18, 20, 26, 26, 31), (17, 21, 26, 27, 29, 36)), [8, -1, 5, 1])
+b (0, 4) T (750, 828) J (3508, 4004) sum 7512 line,branch sums,bounds (8296, ((18, 18, 22, 24, 30, 30), (20, 24, 26, 28, 28, 28)), [-26, 20, -3, 6])
+difference 86
+b (12, 0) T (349, 402) J (1353, 2194) sum 3547 line,branch sums,bounds (23785, ((16, 16, 20, 21), (16, 16, 29, 29)), [1, 3, 152002, 0])
+b (12, 0) T (349, 402) J (1345, 2202) sum 3547 line,branch sums,bounds (24128, ((16, 18, 18, 21), (16, 16, 27, 31)), [5, 1, 152002, 0])
+difference 0
+b (12, 0) T (360, 624) J (1800, 2408) sum 4208 line,branch sums,bounds (9266, ((18, 18, 24, 24), (18, 20, 20, 20, 20, 22)), [2, 6, 152002, 0])
+b (12, 0) T (360, 624) J (1872, 2408) sum 4280 line,branch sums,bounds (9314, ((16, 16, 24, 28), (18, 20, 20, 20, 20, 22)), [6, 3, 152002, 0])
+difference 72
+[(0, 4), (12, 0), (-20, 16)] 3216 (360,624) cannot stay tied. Every divisor of 72 fails.
+Only (360,624) kept tied, forced weight 1/4 on at least four entries of a six-term equation.
+Example compressed row (8502, 8502, 8502, 8502, 20748, 20748) quarter labels in this row [8502]
